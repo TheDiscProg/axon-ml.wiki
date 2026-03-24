@@ -16,3 +16,5 @@ Axon-ml provides two computational contexts:
 
   type Thunk[A] = () => A
 ```
+
+The `Id` is eagerly computed whereas the `Thunk` type is lazily computed.
