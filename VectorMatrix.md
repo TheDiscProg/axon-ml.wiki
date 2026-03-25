@@ -54,3 +54,5 @@ Then, to use it:
 
 ```
 So, the `input` is applied to each of the functions, and then it is scaled.
+
+Currently, the support of matrices of functions is limited, but we should look at developing it.
