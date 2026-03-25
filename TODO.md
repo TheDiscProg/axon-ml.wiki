@@ -10,5 +10,5 @@
 9. Serialization and Persistence: Implement serialization and persistence mechanisms to allow for saving and loading matrices, enabling the use of the library in long-running applications or distributed environments.
 10. Visualization: Provide utilities for visualizing matrices, such as heatmaps or 3D plots, to aid in data exploration and model interpretation.
 11. Interoperability: Consider adding support for interoperability with other popular data science libraries, such as Numpy or Pandas, to facilitate integration with existing workflows.
-12. Unit Tests and Benchmarks: Enhance the codebase with comprehensive unit tests and performance benchmarks to ensure the reliability and efficiency of the library.
+12. Unit Tests and Benchmarks: Enhance the codebase with comprehensive unit tests and performance benchmarks to ensure the reliability and efficiency of the library. DONE: Unit Tests.
 13. Documentation and Examples: Improve the documentation by providing detailed API documentation, usage examples, and tutorials to make the library more accessible and easier to use for developers.
