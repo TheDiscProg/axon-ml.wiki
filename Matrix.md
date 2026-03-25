@@ -15,6 +15,9 @@ Axon-ml provides two computational contexts:
   type Id[A] = A
 
   type Thunk[A] = () => A
+
+  type Func[X, A] = X => A
 ```
 
 The `Id` is eagerly computed whereas the `Thunk` type is lazily computed.
+The `Func[X, A]` can be used to create a matrix of functions.
